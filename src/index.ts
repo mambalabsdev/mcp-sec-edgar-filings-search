@@ -214,7 +214,7 @@ server.registerTool(
       "List SEC EDGAR filings for companies given as tickers, CIK numbers, or exact company names, or search the full text of EDGAR filings since 2001 for phrases. Filter by form type and filing date. Returns one row per filing (company sources) or per matching document (phrases) with form, filing and report dates, accession number, 8-K items, and sec.gov links, plus a free summary row per company or phrase.",
     annotations: {
       title: "Search SEC EDGAR filings",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
