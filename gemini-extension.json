@@ -1,0 +1,25 @@
+{
+  "name": "mcp-sec-edgar-filings-search",
+  "version": "1.0.4",
+  "description": "MCP server for SEC EDGAR Filings Search: SEC filings by company, form, date, and full text.",
+  "mcpServers": {
+    "mcp-sec-edgar-filings-search": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-sec-edgar-filings-search"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
