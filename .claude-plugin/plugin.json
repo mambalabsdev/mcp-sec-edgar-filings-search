@@ -1,0 +1,53 @@
+{
+  "name": "mamba-sec-edgar-filings-search",
+  "displayName": "SEC EDGAR Filings Search",
+  "version": "1.0.4",
+  "description": "MCP server for SEC EDGAR Filings Search: SEC filings by company, form, date, and full text.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/sec-edgar-filings-search",
+  "repository": "https://github.com/mambalabsdev/mcp-sec-edgar-filings-search",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "sec",
+    "edgar",
+    "sec-filings",
+    "10-k",
+    "8-k",
+    "full-text-search",
+    "financial-data",
+    "investor-research",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/sec-edgar-filings-search",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-sec-edgar-filings-search/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-sec-edgar-filings-search": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-sec-edgar-filings-search@1.0.4"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}

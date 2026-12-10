@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-sec-edgar-filings-search"
+        "@mambalabsdev/mcp-sec-edgar-filings-search@1.0.4"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
