@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs SEC EDGAR Filings Search actor on Apify. SEC filings as rows.
 
+![SEC EDGAR Filings Search output sample](docs/screenshots/sec-edgar-filings-search.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
