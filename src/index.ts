@@ -228,6 +228,7 @@ server.registerTool(
       filed_before: z.string().optional().describe("Optional date, YYYY-MM-DD. Keeps filings filed on or before this date."),
       max_filings_per_source: z.number().optional().describe("Most filing rows for each company and each phrase, 1 to 10000. Default 100."),
       dedupe: z.boolean().optional().describe("true (default) returns each filing document once per run, even when two companies or phrases find it. Repeats are not charged."),
+      label_8k_items: z.boolean().optional().describe("false (default) keeps today's output. true adds item_labels (each 8-K item number with its plain words title) and materiality_tag (high, medium, or low, the highest across the filing's items) to every filing row that reports items. No extra charge."),
       max_charge_usd: z.number().optional().describe("Optional. The run stops before a charge that would pass this amount. Summary rows are always returned."),
     },
   },

@@ -88,6 +88,7 @@ Every buyer facing input of the actor. Omitted inputs take the actor's own defau
 | `filed_before` | string | no | Optional date, YYYY-MM-DD. Keeps filings filed on or before this date. |
 | `max_filings_per_source` | number | no | Most filing rows for each company and each phrase, 1 to 10000. Default 100. |
 | `dedupe` | boolean | no | true (default) returns each filing document once per run, even when two companies or phrases find it. Repeats are not charged. |
+| `label_8k_items` | boolean | no | false (default) keeps today's output. true adds item_labels (each 8-K item number with its plain words title) and materiality_tag (high, medium, or low, the highest across the filing's items) to every filing row that reports items. No extra charge. |
 | `max_charge_usd` | number | no | Optional. The run stops before a charge that would pass this amount. Summary rows are always returned. |
 
 ## Pricing
